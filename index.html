@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-app="1">
+<head>
+<meta charset="utf-8">
+<title>Hyderabad Cycle Race</title>
+<meta name="claude:search" content="A 3D bicycle racing game played in the browser on a phone or computer. Race five rivals on four Hyderabad tracks: the solar-roofed cycle track from TSPA to Kollur, Charminar and the Old City, Tank Bund beside Hussain Sagar, and Golconda Fort. Dodge walkers, buffaloes, autos, dogs and chai carts, and hit boost plates. Easy, medium and hard levels, with morning, sunset and night rides.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="description" content="Race five rivals through Hyderabad: the solar cycle track, Charminar, Tank Bund and Golconda.">
+<meta name="theme-color" content="#0e1d3a"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Hyd Cycle Race">
+<link rel="icon" href="assets/icon-192.png"><link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wdth,wght@75..125,400..800&family=Noto+Nastaliq+Urdu:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="load">
+<canvas id="view" tabindex="-1" aria-label="The race"></canvas>
+<div id="speed" aria-hidden="true"></div>
+<div id="splash" aria-hidden="true"></div>
+<div id="load"><p class="te">హైదరాబాద్</p><h1>Hyderabad Cycle Race</h1><div class="track"><i id="bar"></i></div><p id="say" role="status">Opening the shutters</p></div>
+<main id="menu">
+  <header><h1>Hyderabad Cycle Race</h1><p>Six riders, four tracks, and one buffalo who will not move.</p></header>
+  <div id="tracks" role="group" aria-label="Tracks"></div>
+  <section><h2>Level</h2><div id="levels" class="seg"></div><p id="hint"></p></section>
+  <div class="two"><section><h2>Time of day</h2><div id="times" class="seg"></div></section><section><h2>Rider</h2><div id="who" class="seg"></div></section></div>
+  <button id="start" type="button">Start race</button>
+  <div class="row"><button id="tSound" type="button"></button><button id="tMusic" type="button"></button><button id="full" type="button">Full screen</button><details><summary>Credits</summary><p><b>Adithya Vinjamoori</b><br><a href="https://advin.netlify.app/" target="_blank" rel="noopener">advin.netlify.app</a></p><p><a href="assets/LICENSES.txt" target="_blank" rel="noopener">Asset licences</a></p></details></div>
+</main>
+<div id="hud">
+  <div id="place"><b id="pos">1</b><sup id="nth">st</sup><span>of 6</span></div>
+  <div id="line"><div id="stops"></div><div class="rail"></div><div id="dots"></div><p id="left"></p></div>
+  <div id="right"><span id="clock">0:00.0</span><button id="bPause" type="button" aria-label="Pause"><i></i><i></i></button></div>
+  <div id="meter"><div><b id="kmh">0</b> km/h</div><div class="bar"><i id="energy"></i></div><small>Sprint</small></div>
+  <div id="bubble" aria-hidden="true"><span></span></div>
+  <div id="toast" role="status"><b></b><span></span></div>
+  <div id="count" aria-live="assertive"></div>
+  <div id="teach" hidden><p class="keys">Arrow keys steer. Hold up or Shift to sprint, down to brake. Space rings the bell: walkers, dogs and goats move. Buffaloes do not. Chai fills your sprint.</p><p class="fingers">Slide a thumb anywhere to steer. The bell moves walkers, dogs and goats, not buffaloes. Glowing plates boost you, and chai fills your sprint.</p></div>
+  <div class="pad left"><button id="bBell" type="button">Bell</button></div><div class="pad rightpad"><button id="bBrake" type="button">Brake</button><button id="bSprint" type="button">Sprint</button></div>
+</div>
+<div id="thumb" hidden><i></i></div>
+<div id="pause" class="sheet" role="dialog" aria-label="Paused"><h2>Paused</h2><button id="resume" class="big" type="button">Keep riding</button><button id="restart" type="button">Restart</button><button id="quit" type="button">Main menu</button></div>
+<div id="result" class="sheet" role="dialog" aria-label="Result"><h2 id="rTitle"></h2><p id="rNote"></p><ol id="board"></ol><div id="stats"></div><button id="again" class="big" type="button">Race again</button><button id="next" type="button"></button><button id="home" type="button">Main menu</button></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+Graphics engine: Three.js, MIT licence, https://threejs.org (full text in vendor/three-LICENSE.txt).
+Characters, leaf and bark pictures, and file preparation: Boris Bikes contributors, under the MIT licence below. Character base: MakeHuman / MPFB2, CC0. Cars: 'Generic passenger car pack' by Comrade1280, CC BY 4.0, https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5 (simplified, recoloured). Skies, asphalt, gravel, paving, grass: Poly Haven and ambientCG, CC0.
+
+MIT License
+
+Copyright (c) 2026 Boris Bikes contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Tracks are shortened, and buildings, shops and adverts are imagined around real landmarks. An independent project, not connected with HMDA or anyone named.
