@@ -8,6 +8,12 @@ export const TRACKS = [
     zones: [[520, 'green'], [1080, 'homes'], [1960, 'towers'], [2420, 'rocks'], [9999, 'blocks']], things: { dog: 3, buffalo: 2, coconut: 2, chai: 2, goats: 2, breaker: 2, puddle: 1 },
   },
   {
+    // no cycle track here: the riders share an ordinary two-way city road. half: half its width, shift: where the riders line up, potholes: metres between them
+    id: 'boyenpally', theme: 'street', name: 'Secunderabad to Boyenpally', te: 'సికింద్రాబాద్ – బోయిన్‌పల్లి', from: 'Secunderabad', to: 'Boyenpally', length: 2600, line: '#e8b21c', tone: '#8d8f94', road: { half: 6.9, shift: -2.9, potholes: 34 },
+    stops: [{ s: 0, name: 'Secunderabad', short: "Sec'bad", te: 'సికింద్రాబాద్' }, { s: 430, name: 'Clock Tower', short: 'Clock Twr', te: 'క్లాక్ టవర్' }, { s: 830, name: 'Patny', te: 'ప్యాట్నీ' }, { s: 1290, name: 'Paradise', te: 'ప్యారడైజ్' }, { s: 1940, name: 'Tadbund', te: 'తాడ్‌బండ్' }, { s: 2600, name: 'Boyenpally', te: 'బోయిన్‌పల్లి' }],
+    open: [[-1e4, 1e4]], flyover: 1345, bends: [[.3, 480, .2], [.13, 170, 1.2], [.05, 83, .4]], hills: [[1.6, 260, 0], [.6, 110, 1]], zones: [[1400, 'market'], [1920, 'camp'], [9999, 'town']], things: { breaker: 6, buffalo: 2, dog: 2, goats: 1, barricade: 3, parked: 3, chai: 1, fruit: 1, corn: 1, puddle: 2, coconut: 1 },
+  },
+  {
     id: 'charminar', theme: 'old', name: 'Charminar and Old City', te: 'చార్మినార్', from: 'Madina', to: 'Mahbub Chowk', length: 2200, line: '#e0a94a', tone: '#b9b2a6',
     stops: [{ s: 0, name: 'Madina Circle', short: 'Madina', te: 'మదీనా' }, { s: 700, name: 'Pathergatti', te: 'పత్తర్‌గట్టి' }, { s: 1080, name: 'Charkaman', short: '', te: 'చార్ కమాన్' }, { s: 1400, name: 'Charminar', te: 'చార్మినార్' }, { s: 2200, name: 'Mahbub Chowk', short: 'Mahbub', te: 'మహబూబ్ చౌక్' }],
     open: [[-1e4, 1e4]], flyover: -9999, bends: [[.1, 420, .3], [.05, 170, 1.4]], hills: [[.7, 230, 0]], zones: [[9999, 'bazaar']], things: { bangles: 3, chai: 2, auto: 4, goats: 1, balloons: 2, fruit: 2, breaker: 2, dog: 1 },
@@ -24,9 +30,9 @@ export const TRACKS = [
   },
 ];
 export const LEVELS = {
-  easy: { name: 'Easy', text: 'Few walkers, relaxed rivals', cruise: 11.2, gap: 44, every: 135, cross: .08, group: .1, pads: 11, rivals: .92, miss: .5 },
-  medium: { name: 'Medium', text: 'Busy track, quick rivals', cruise: 12.8, gap: 29, every: 92, cross: .22, group: .22, pads: 9, rivals: 1.0, miss: .3 },
-  hard: { name: 'Hard', text: 'Crowded, and nobody waits', cruise: 14.6, gap: 20, every: 64, cross: .34, group: .3, pads: 8, rivals: 1.035, miss: .2 },
+  easy: { name: 'Easy', text: 'Few walkers, relaxed rivals', cruise: 11.2, gap: 44, every: 135, cross: .08, group: .1, pads: 11, cars: [13, 9], rivals: .92, miss: .5 },
+  medium: { name: 'Medium', text: 'Busy track, quick rivals', cruise: 12.8, gap: 29, every: 92, cross: .22, group: .22, pads: 9, cars: [18, 12], rivals: 1.0, miss: .3 },
+  hard: { name: 'Hard', text: 'Crowded, and nobody waits', cruise: 14.6, gap: 20, every: 64, cross: .34, group: .3, pads: 8, cars: [24, 16], rivals: 1.035, miss: .2 },
 };
 export const hash = (a, b = 0) => { let h = Math.imul(a | 0, 374761393) + Math.imul(b | 0, 668265263) | 0; h = Math.imul(h ^ h >>> 13, 1274126177); return ((h ^ h >>> 16) >>> 0) / 4294967296; };
 export const clamp = (x, a, b) => x < a ? a : x > b ? b : x, mix = (a, b, t) => a + (b - a) * t, damp = (a, b, k, dt) => b + (a - b) * Math.exp(-k * dt);

@@ -7,6 +7,7 @@ export const LINES = {
   // rivals, as they pass you
   rival: ['Side ivvu ra bhai!', 'Hallu aao mia, hallu!', 'Finish line daggara kaluddam!', 'Kya mia, thak gaye?', 'Chai taagi ra po!', 'Nakko bhai, tumse na hoga!'],
   auto: ['Kidhar jaana bhai?', 'Meter pe nahi aata mia!', 'Aagu ra bhai, turning undi!'],
+  car: ['Dekh ke chalao bhai!', 'Side ivvu ra ayya!', 'Horn sunayi nahi deta kya?', 'Cycle aa? Ee road meeda?'], bike: ['Side side side!', 'Aagu ra bhai, naku late aindi!', 'Kya mia, race lagate?'], bus: ['Boyenpally, Boyenpally! Ekkandi ekkandi!', 'Mundhuku jarugandi!'], parked: ['Do minute bhai, bas do minute!'],
   chai: ['Ek chai peeke jao mia!', 'Garam chai, garam chai!'], bangles: ['Gaajulu, gaajulu! Chudandi akka!'], fruit: ['Taaza fruit, le lo bhai!'], corn: ['Mokka jonna! Vedi vedi!'], balloons: ['Balloon jagratha ra bhai!'],
 };
 // the big message after you hit someone, and its meaning
